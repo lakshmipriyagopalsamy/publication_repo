@@ -1,0 +1,31 @@
+---
+layout: default
+---
+{%- if page.listing -%}
+<article class="post">
+  <header class="post-header"><h1 class="post-title">{{ page.title | escape }}</h1></header>
+  <div class="post-content">{{ content }}</div>
+</article>
+{%- else -%}
+<article class="post">
+  <header class="post-header">
+    {%- assign section = page.kind | append: "s" -%}{%- assign labels = "paper:Papers,blog:Blog posts,talk:Talks" | split: "," -%}{%- for l in labels -%}{%- assign kv = l | split: ":" -%}{%- if kv[0] == page.kind -%}{%- assign label = kv[1] -%}{%- endif -%}{%- endfor -%}
+    <p class="post-meta"><a href="{{ section | append: "/" | relative_url }}">← {{ label }}</a></p>
+    <h1 class="post-title">{{ page.title | escape }}</h1>
+    <p class="post-meta">
+      {%- if page.venue %}{{ page.venue }}{% endif -%}
+      {%- if page.type %} · {{ page.type }}{% endif -%}
+      {%- if page.date %} · {{ page.date | date: "%-d %B %Y" }}{% endif %}
+      · <span class="status status-{{ page.status | slugify }}">{{ page.status }}</span>
+    </p>
+    {%- if page.link or page.doi or page.pdf -%}
+    <p>
+      {%- if page.link %}<a href="{{ page.link }}">Read it on {{ page.venue | default: "the publisher's site" }} →</a>{% endif -%}
+      {%- if page.doi %} · DOI: <a href="https://doi.org/{{ page.doi }}">{{ page.doi }}</a>{% endif -%}
+      {%- if page.pdf %} · <a href="{% if page.pdf contains "://" %}{{ page.pdf }}{% else %}{{ page.pdf | relative_url }}{% endif %}">PDF</a>{% endif -%}
+    </p>
+    {%- endif -%}
+  </header>
+  <div class="post-content">{{ content }}</div>
+</article>
+{%- endif -%}

@@ -1,0 +1,43 @@
+title: Lakshmi Priya Gopalsamy
+description: >-
+  Papers, research and writing on applied AI, agentic systems, AI governance
+  and software engineering practice.
+author: Lakshmi Priya Gopalsamy
+url: https://lakshmipriyagopalsamy.github.io
+baseurl: /publication_repo
+lang: en
+
+theme: minima
+plugins:
+  - jekyll-seo-tag
+  - jekyll-sitemap
+  - jekyll-relative-links
+  - jekyll-readme-index
+
+readme_index:
+  with_frontmatter: true   # each folder README.md becomes that folder's page
+
+minima:
+  social_links:
+    devto: lakshmi_priyagopalsamy_e
+dev_to_username: lakshmi_priyagopalsamy_e
+
+header_pages:
+  - papers/README.md
+  - blogs/README.md
+  - talks/README.md
+
+defaults:
+  - scope: { path: "papers" }
+    values: { layout: piece, kind: paper }
+  - scope: { path: "blogs" }
+    values: { layout: piece, kind: blog }
+  - scope: { path: "talks" }
+    values: { layout: piece, kind: talk }
+
+exclude:
+  - README.md
+  - LICENSE
+  - Gemfile
+  - Gemfile.lock
+  - vendor

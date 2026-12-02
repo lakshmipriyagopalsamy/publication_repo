@@ -1,0 +1,9 @@
+---
+---
+@import "minima";
+
+.status { font-size: .8em; padding: 1px 7px; border-radius: 9px; border: 1px solid #ccc; white-space: nowrap; }
+.status-published { background: #e6f4ea; border-color: #9ccfa8; }
+.status-under-review { background: #fff4e0; border-color: #e8c27a; }
+.status-draft { background: #eef1f6; border-color: #b9c3d3; }
+.status-archived { background: #f3f3f3; color: #777; }

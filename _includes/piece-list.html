@@ -1,0 +1,16 @@
+{%- assign items = site.pages | where: "kind", include.kind | where_exp: "p", "p.listing != true" | sort: "date", "first" | reverse -%}
+{%- if items.size == 0 -%}<p>Nothing here yet.</p>{%- else -%}
+<ul class="post-list">
+{%- for p in items %}
+  <li>
+    <span class="post-meta">
+      {%- if p.venue %}{{ p.venue }}{% endif -%}
+      {%- if p.date %} · {{ p.date | date: "%b %Y" }}{% endif %}
+      · <span class="status status-{{ p.status | slugify }}">{{ p.status }}</span>
+    </span>
+    <h3><a class="post-link" href="{{ p.url | relative_url }}">{{ p.title | escape }}</a></h3>
+    {%- if p.summary and include.summaries %}<p>{{ p.summary }}</p>{% endif %}
+  </li>
+{%- endfor %}
+</ul>
+{%- endif -%}
