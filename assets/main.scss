@@ -7,3 +7,10 @@
 .status-under-review { background: #fff4e0; border-color: #e8c27a; }
 .status-draft { background: #eef1f6; border-color: #b9c3d3; }
 .status-archived { background: #f3f3f3; color: #777; }
+
+// Article bodies (papers, blog posts, talks): justified paragraphs and list items, with hyphenation so
+// lines don't open wide gaps. Tables and headings stay left-aligned. Narrow screens stay left-aligned.
+.piece-body p, .piece-body li { text-align: justify; -webkit-hyphens: auto; hyphens: auto; }
+@media (max-width: 600px) {
+  .piece-body p, .piece-body li { text-align: left; }
+}
