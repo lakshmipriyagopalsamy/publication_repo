@@ -1,9 +1,11 @@
 ---
 title: "CATS: An Engineering Practice for Absorbing Change Safely"
-venue: White paper (self-published on GitHub)
+venue: Zenodo
 type: White paper
 status: published
 date: 2026-12-04
+link: https://doi.org/10.5281/zenodo.24846940
+doi: 10.5281/zenodo.24846940
 summary: "A general software-engineering practice (Contracts, Automated verification, Telemetry, Simplification, with human ownership) for keeping a system's ability to absorb change in step with how fast change is produced."
 ---
 
@@ -13,8 +15,7 @@ License: CC BY 4.0
 {: style="text-align: left"}
 
 **Cite as:** Gopalsamy, L. P. *CATS: An Engineering Practice for Absorbing Change Safely* (white paper,
-version 1.0), 2026.
-[github.com/lakshmipriyagopalsamy/publication_repo](https://github.com/lakshmipriyagopalsamy/publication_repo/tree/main/papers/whitepaper-cats-framework)
+version 1.0), 2026. doi:[10.5281/zenodo.24846940](https://doi.org/10.5281/zenodo.24846940)
 {: style="text-align: left"}
 
 ## Summary
