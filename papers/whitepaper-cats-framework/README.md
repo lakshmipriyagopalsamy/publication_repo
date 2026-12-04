@@ -7,11 +7,15 @@ date: 2026-12-04
 summary: "A general software-engineering practice (Contracts, Automated verification, Telemetry, Simplification, with human ownership) for keeping a system's ability to absorb change in step with how fast change is produced."
 ---
 
-**Version 1.0 · December 2026**
-Lakshmi Priya Gopalsamy, Independent Researcher · ORCID 0009-0002-3628-2540
-License: CC BY 4.0 · Cite as: Gopalsamy, L. P. *CATS: An Engineering Practice for Absorbing Change
-Safely* (white paper, version 1.0), 2026.
-https://github.com/lakshmipriyagopalsamy/publication_repo/tree/main/papers/whitepaper-cats-framework
+**Version 1.0 · December 2026**<br>
+Lakshmi Priya Gopalsamy, Independent Researcher · ORCID 0009-0002-3628-2540<br>
+License: CC BY 4.0
+{: style="text-align: left"}
+
+**Cite as:** Gopalsamy, L. P. *CATS: An Engineering Practice for Absorbing Change Safely* (white paper,
+version 1.0), 2026.
+[github.com/lakshmipriyagopalsamy/publication_repo](https://github.com/lakshmipriyagopalsamy/publication_repo/tree/main/papers/whitepaper-cats-framework)
+{: style="text-align: left"}
 
 ## Summary
 
